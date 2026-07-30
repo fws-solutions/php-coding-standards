@@ -11,7 +11,7 @@
     ],
     "minimum-stability": "stable",
     "require": {
-        "wp-coding-standards/wpcs": "^2.3",
+        "wp-coding-standards/wpcs": "^3.4",
         "dealerdirect/phpcodesniffer-composer-installer": "^0.7.1"
     }
 }
